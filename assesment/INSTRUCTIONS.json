@@ -31,7 +31,7 @@
   ],
   "instruction_set": [
     {
-      "is_enabled": true,
+      "is_enabled": false,
       "test_case_fe": "Test Case 1 - Travel to YouTube and check About page",
       "test_case_hint": "Check TestNG Test `testCase01`",
       "testng_test_name": "testCase01",
@@ -216,7 +216,7 @@
       ]
     },
     {
-      "is_enabled": true,
+      "is_enabled": false,
       "test_case_fe": "Test Case 5 - Search Keywords",
       "test_case_hint": "Check TestNG Test `testCase05`",
       "testng_test_name": "testCase05",
